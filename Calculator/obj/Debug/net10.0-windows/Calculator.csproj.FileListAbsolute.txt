@@ -1,0 +1,14 @@
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/bin/Debug/net10.0-windows/Calculator
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/bin/Debug/net10.0-windows/Calculator.deps.json
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/bin/Debug/net10.0-windows/Calculator.runtimeconfig.json
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/bin/Debug/net10.0-windows/Calculator.dll
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/bin/Debug/net10.0-windows/Calculator.pdb
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.AssemblyInfoInputs.cache
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.AssemblyInfo.cs
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.csproj.CoreCompileInputs.cache
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.dll
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/refint/Calculator.dll
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.pdb
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/Calculator.genruntimeconfig.cache
+/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/obj/Debug/net10.0-windows/ref/Calculator.dll

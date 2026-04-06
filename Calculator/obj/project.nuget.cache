@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "v6wF34poppE=",
+  "success": true,
+  "projectFilePath": "/Users/ayemyint/style_match_backend/WindowsFormCalculator/Calculator/Calculator.csproj",
+  "expectedPackageFiles": [
+    "/Users/ayemyint/.nuget/packages/microsoft.windowsdesktop.app.ref/10.0.1/microsoft.windowsdesktop.app.ref.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
